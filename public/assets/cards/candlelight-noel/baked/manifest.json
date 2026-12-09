@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "card": "candlelight-noel",
+  "entries": [
+    {
+      "key": "/assets/cards/candlelight-noel/cover.webp|1|2.2",
+      "name": "cover",
+      "normal": "cover-normal.webp",
+      "surface": "cover-surface.webp"
+    },
+    {
+      "key": "snow|candlelight-noel",
+      "name": "snow-mask",
+      "src": "snow-mask.webp"
+    },
+    {
+      "key": "left-stickers|candlelight-noel",
+      "name": "left",
+      "normal": "left-normal.webp",
+      "surface": "left-surface.webp"
+    },
+    {
+      "key": "sheet-stickers|candlelight-noel",
+      "name": "sheet",
+      "normal": "sheet-normal.webp",
+      "surface": "sheet-surface.webp"
+    },
+    {
+      "key": "base|candlelight-noel|1|2.2",
+      "name": "base",
+      "normal": "base-normal.webp",
+      "surface": "base-surface.webp"
+    },
+    {
+      "key": "layer|/assets/cards/candlelight-noel/elements/wreath-gold.webp|390",
+      "name": "layer-wreath-gold",
+      "normal": "layer-wreath-gold-normal.webp",
+      "surface": "layer-wreath-gold-surface.webp"
+    },
+    {
+      "key": "layer|/assets/cards/candlelight-noel/elements/lantern.webp|225",
+      "name": "layer-lantern",
+      "normal": "layer-lantern-normal.webp",
+      "surface": "layer-lantern-surface.webp"
+    },
+    {
+      "key": "layer|/assets/cards/candlelight-noel/elements/star-gold.webp|69",
+      "name": "layer-star-left",
+      "normal": "layer-star-left-normal.webp",
+      "surface": "layer-star-left-surface.webp"
+    },
+    {
+      "key": "layer|/assets/cards/candlelight-noel/elements/star-gold.webp|81",
+      "name": "layer-star-right",
+      "normal": "layer-star-right-normal.webp",
+      "surface": "layer-star-right-surface.webp"
+    }
+  ]
+}

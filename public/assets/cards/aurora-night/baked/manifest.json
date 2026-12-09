@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "card": "aurora-night",
+  "entries": [
+    {
+      "key": "/assets/cards/aurora-night/cover.webp|1|2.2",
+      "name": "cover",
+      "normal": "cover-normal.webp",
+      "surface": "cover-surface.webp"
+    },
+    {
+      "key": "snow|aurora-night",
+      "name": "snow-mask",
+      "src": "snow-mask.webp"
+    },
+    {
+      "key": "left-stickers|aurora-night",
+      "name": "left",
+      "normal": "left-normal.webp",
+      "surface": "left-surface.webp"
+    },
+    {
+      "key": "sheet-stickers|aurora-night",
+      "name": "sheet",
+      "normal": "sheet-normal.webp",
+      "surface": "sheet-surface.webp"
+    },
+    {
+      "key": "base|aurora-night|1|2.2",
+      "name": "base",
+      "normal": "base-normal.webp",
+      "surface": "base-surface.webp"
+    },
+    {
+      "key": "layer|/assets/cards/aurora-night/elements/star-aurora.webp|300",
+      "name": "layer-star-aurora",
+      "normal": "layer-star-aurora-normal.webp",
+      "surface": "layer-star-aurora-surface.webp"
+    },
+    {
+      "key": "layer|/assets/cards/aurora-night/elements/cloud-1.webp|285",
+      "name": "layer-cloud",
+      "normal": "layer-cloud-normal.webp",
+      "surface": "layer-cloud-surface.webp"
+    },
+    {
+      "key": "layer|/assets/cards/aurora-night/elements/snowflake-3.webp|135",
+      "name": "layer-snowflake",
+      "normal": "layer-snowflake-normal.webp",
+      "surface": "layer-snowflake-surface.webp"
+    },
+    {
+      "key": "layer|/assets/cards/aurora-night/elements/star-1.webp|84",
+      "name": "layer-star-small",
+      "normal": "layer-star-small-normal.webp",
+      "surface": "layer-star-small-surface.webp"
+    }
+  ]
+}
