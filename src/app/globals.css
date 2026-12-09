@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+/* ── Self-hosted fonts ───────────────────────────────────────────────────────
+   Open-source fonts, OFL 1.1, served from /assets/fonts — never Google Fonts.
+   Files are lazy: the browser only downloads a face once some text uses it.
+   - 霞鹜文楷 Lite (lxgw/LxgwWenKai-Lite v1.530, LXGWWenKaiLite-Regular)
+   - 寒蝉春风 / 寒蝉秋鸿 (Warren2060/ChillCalligraphy, 春秋 v1.650)
+   - 得意黑 Smiley Sans (atelier-anchor/smiley-sans v2.0.1, Oblique)
+   See public/assets/fonts/ATTRIBUTION.md. */
+@font-face {
+  font-family: "LXGW WenKai Lite";
+  src: url("/assets/fonts/lxgw-wenkai-lite.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Chill ChunFeng";
+  src: url("/assets/fonts/chill-chunfeng.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Chill QiuHong";
+  src: url("/assets/fonts/chill-qiuhong.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Smiley Sans";
+  src: url("/assets/fonts/smiley-sans.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg-canvas: #fbfaf9;
+  --text-primary: #1a1816;
+  --text-muted: #7a736b;
+  --dock-bg: rgba(255, 255, 255, 0.88);
+  --dock-border: rgba(26, 24, 22, 0.08);
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+
+/* Tailwind preflight leaves buttons on the default arrow. Clickable controls should show a hand. */
+:where(
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  a[href],
+  label,
+  summary,
+  select:not(:disabled),
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled),
+  input[type="file"]:not(:disabled),
+  input[type="range"]:not(:disabled),
+  input[type="color"]:not(:disabled)
+) {
+  cursor: pointer;
+}
+
+/* ── Loading veil (layout.tsx) ─────────────────────────────────────────────
+   Painted from the very first HTML: pure CSS + a 4.5KB SVG, no Three.js, no
+   hydration. window.hideChristmasLoading() adds .is-hidden (480ms fade). */
+.site-loading {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: var(--bg-canvas);
+  display: grid;
+  place-items: center;
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity 480ms ease,
+    visibility 480ms ease;
+}
+.site-loading.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.loading-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(100%, 420px);
+  padding: 28px;
+  text-align: center;
+}
+.loading-card {
+  width: min(280px, 70vw);
+  height: auto;
+  display: block;
+}
+.loading-brand {
+  margin: 0 0 9px;
+  font:
+    italic 500 clamp(32px, 7vw, 43px) / 1.2 "Snell Roundhand",
+    "Apple Chancery",
+    "Brush Script MT",
+    cursive;
+  color: var(--text-primary);
+}
+.loading-message {
+  font: 400 12px/1.8 Georgia, serif;
+  letter-spacing: 0.035em;
+  color: var(--text-muted);
+  margin: 0;
+}
+.loading-dots {
+  display: flex;
+  gap: 7px;
+  margin-top: 24px;
+  align-items: center;
+  justify-content: center;
+}
+.loading-dots i {
+  display: block;
+  width: 4px;
+  height: 4px;
+  background: #b9a58c;
+  border-radius: 50%;
+  animation: loading-pulse 1.35s ease-in-out infinite;
+}
+.loading-dots i:nth-child(2) {
+  animation-delay: 0.18s;
+}
+.loading-dots i:nth-child(3) {
+  animation-delay: 0.36s;
+}
+@keyframes loading-pulse {
+  0%,
+  70%,
+  100% {
+    opacity: 0.28;
+    transform: scale(0.8);
+  }
+  35% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-loading {
+    transition: none;
+  }
+  .loading-dots i {
+    animation: none;
+  }
+}
+
+@keyframes snow-fall {
+  0% {
+    transform: translateY(-10vh) translateX(0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.7;
+  }
+  85% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(105vh) translateX(20px);
+    opacity: 0;
+  }
+}
+
+.snowflake {
+  animation: snow-fall linear infinite;
+}
+
+/* Toast: rises a few pixels as it appears. */
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

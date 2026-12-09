@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js
+.next/
+out/
+
+# Local data & uploads
+data/
+public/uploads/
+
+# Raw source art (image-model output): the public/ build products and
+# src/lib/cards/*.layers.json layouts are tracked; keep the raw sources local.
+assets-src/
+
+# Local notes and design specs: deploy.md stays tracked.
+docs/*
+!docs/deploy.md
+
+# Misc
+.DS_Store
+*.log
+__pycache__/
+
+# TypeScript
+*.tsbuildinfo
+
+# Ryugi scratch (workspaces are recreated per spec)
+.ryugi/
+
+# Env files (template lives in .env.example)
+.env*
+!.env.example
+
+# Personal deploy config: copy wrangler.jsonc.example and fill in your own
+# database_id and domain (docs/deploy.md). Kept out of git.
+wrangler.jsonc
+
+# Cloudflare build output
+.open-next/
+.wrangler/

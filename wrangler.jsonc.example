@@ -1,0 +1,29 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "christmas-letters",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-11-18",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  // Your own domain. Letter links use the host the sender opened.
+  // The zone must live in the same Cloudflare account.
+  "routes": [{ "pattern": "cards.example.com", "custom_domain": true }],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "christmas-letters",
+      // Replace with the database_id from your Cloudflare D1 database.
+      "database_id": "replace-with-your-d1-database-id",
+      "migrations_dir": "migrations"
+    }
+  ],
+  // Uploaded songs: Cloudflare KV is free-tier and needs no card. The
+  // namespace was created with the API (docs/deploy.md); one value holds one
+  // audio file (KV limit 25 MiB, uploads are capped at 20 MiB).
+  "kv_namespaces": [
+    {
+      "binding": "MUSIC_FILES",
+      "id": "replace-with-your-kv-namespace-id"
+    }
+  ]
+}

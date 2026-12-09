@@ -1,0 +1,50 @@
+{
+  "name": "christmas-cards",
+  "version": "0.1.0",
+  "private": true,
+  "description": "3D interactive Christmas cards: pick a paper-cut card, write a wish, seal it with wax, and send it as a link. Next.js + Three.js on Cloudflare.",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "author": "dongliang",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dongliang1993/christmas-cards.git"
+  },
+  "keywords": ["christmas", "card", "3d", "three.js", "next.js", "cloudflare-workers"],
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "vitest run",
+    "cf:build": "opennextjs-cloudflare build",
+    "cf:preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "cf:deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "db:migrate:local": "wrangler d1 migrations apply christmas-letters --local",
+    "db:migrate:remote": "wrangler d1 migrations apply christmas-letters --remote"
+  },
+  "dependencies": {
+    "@opennextjs/cloudflare": "^1.20.17",
+    "@radix-ui/react-popover": "1.1.4",
+    "clsx": "2.1.1",
+    "lucide-react": "^0.468.0",
+    "nanoid": "^5.0.9",
+    "next": "^15.1.6",
+    "react": "^19.0.0",
+    "react-day-picker": "9.4.4",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "3.0.2",
+    "three": "^0.172.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.172.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.2",
+    "vitest": "3.2.4",
+    "wrangler": "^4.163.0"
+  }
+}
