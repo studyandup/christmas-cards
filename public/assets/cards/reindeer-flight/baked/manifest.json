@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "card": "reindeer-flight",
+  "entries": [
+    {
+      "key": "/assets/cards/reindeer-flight/cover.webp|1|2.2",
+      "name": "cover",
+      "normal": "cover-normal.webp",
+      "surface": "cover-surface.webp"
+    },
+    {
+      "key": "snow|reindeer-flight",
+      "name": "snow-mask",
+      "src": "snow-mask.webp"
+    },
+    {
+      "key": "left-stickers|reindeer-flight",
+      "name": "left",
+      "normal": "left-normal.webp",
+      "surface": "left-surface.webp"
+    },
+    {
+      "key": "sheet-stickers|reindeer-flight",
+      "name": "sheet",
+      "normal": "sheet-normal.webp",
+      "surface": "sheet-surface.webp"
+    },
+    {
+      "key": "base|reindeer-flight|1|2.2",
+      "name": "base",
+      "normal": "base-normal.webp",
+      "surface": "base-surface.webp"
+    },
+    {
+      "key": "layer|/assets/cards/reindeer-flight/elements/reindeer.webp|465",
+      "name": "layer-reindeer",
+      "normal": "layer-reindeer-normal.webp",
+      "surface": "layer-reindeer-surface.webp"
+    },
+    {
+      "key": "layer|/assets/cards/reindeer-flight/elements/moon.webp|120",
+      "name": "layer-moon",
+      "normal": "layer-moon-normal.webp",
+      "surface": "layer-moon-surface.webp"
+    },
+    {
+      "key": "layer|/assets/cards/reindeer-flight/elements/star-2.webp|90",
+      "name": "layer-star-left",
+      "normal": "layer-star-left-normal.webp",
+      "surface": "layer-star-left-surface.webp"
+    },
+    {
+      "key": "layer|/assets/cards/reindeer-flight/elements/star-2.webp|84",
+      "name": "layer-star-right",
+      "normal": "layer-star-right-normal.webp",
+      "surface": "layer-star-right-surface.webp"
+    },
+    {
+      "key": "layer|/assets/cards/reindeer-flight/elements/snowflake-3.webp|120",
+      "name": "layer-snowflake",
+      "normal": "layer-snowflake-normal.webp",
+      "surface": "layer-snowflake-surface.webp"
+    }
+  ]
+}

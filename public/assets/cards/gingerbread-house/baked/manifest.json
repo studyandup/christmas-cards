@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "card": "gingerbread-house",
+  "entries": [
+    {
+      "key": "/assets/cards/gingerbread-house/cover.webp|1|2.2",
+      "name": "cover",
+      "normal": "cover-normal.webp",
+      "surface": "cover-surface.webp"
+    },
+    {
+      "key": "snow|gingerbread-house",
+      "name": "snow-mask",
+      "src": "snow-mask.webp"
+    },
+    {
+      "key": "left-stickers|gingerbread-house",
+      "name": "left",
+      "normal": "left-normal.webp",
+      "surface": "left-surface.webp"
+    },
+    {
+      "key": "sheet-stickers|gingerbread-house",
+      "name": "sheet",
+      "normal": "sheet-normal.webp",
+      "surface": "sheet-surface.webp"
+    },
+    {
+      "key": "base|gingerbread-house|1|2.2",
+      "name": "base",
+      "normal": "base-normal.webp",
+      "surface": "base-surface.webp"
+    },
+    {
+      "key": "layer|/assets/cards/gingerbread-house/elements/gingerbread-man.webp|247.5",
+      "name": "layer-gingerbread-man",
+      "normal": "layer-gingerbread-man-normal.webp",
+      "surface": "layer-gingerbread-man-surface.webp"
+    },
+    {
+      "key": "layer|/assets/cards/gingerbread-house/elements/candy-canes.webp|165",
+      "name": "layer-candy-canes",
+      "normal": "layer-candy-canes-normal.webp",
+      "surface": "layer-candy-canes-surface.webp"
+    },
+    {
+      "key": "layer|/assets/cards/gingerbread-house/elements/star-gold.webp|69",
+      "name": "layer-star-left",
+      "normal": "layer-star-left-normal.webp",
+      "surface": "layer-star-left-surface.webp"
+    },
+    {
+      "key": "layer|/assets/cards/gingerbread-house/elements/star-gold.webp|81",
+      "name": "layer-star-right",
+      "normal": "layer-star-right-normal.webp",
+      "surface": "layer-star-right-surface.webp"
+    },
+    {
+      "key": "layer|/assets/cards/gingerbread-house/elements/ornament-pair.webp|165",
+      "name": "layer-ornament-pair",
+      "normal": "layer-ornament-pair-normal.webp",
+      "surface": "layer-ornament-pair-surface.webp"
+    }
+  ]
+}
