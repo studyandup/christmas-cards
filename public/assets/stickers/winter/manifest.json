@@ -1,0 +1,137 @@
+{
+  "set": "winter",
+  "stickers": [
+    {
+      "id": "star-gold",
+      "label": "金色星星",
+      "material": "foil",
+      "src": "/assets/stickers/winter/star-gold.webp"
+    },
+    {
+      "id": "sparkles",
+      "label": "闪光",
+      "material": "foil",
+      "src": "/assets/stickers/winter/sparkles.webp"
+    },
+    {
+      "id": "bell",
+      "label": "铃铛",
+      "material": "foil",
+      "src": "/assets/stickers/winter/bell.webp"
+    },
+    {
+      "id": "moon",
+      "label": "弯月",
+      "material": "foil",
+      "src": "/assets/stickers/winter/moon.webp"
+    },
+    {
+      "id": "snowflake",
+      "label": "雪花",
+      "material": "pearl",
+      "src": "/assets/stickers/winter/snowflake.webp"
+    },
+    {
+      "id": "cloud",
+      "label": "云朵",
+      "material": "pearl",
+      "src": "/assets/stickers/winter/cloud.webp"
+    },
+    {
+      "id": "holly",
+      "label": "冬青",
+      "material": "paint",
+      "src": "/assets/stickers/winter/holly.webp"
+    },
+    {
+      "id": "pine-tree",
+      "label": "小松树",
+      "material": "paint",
+      "src": "/assets/stickers/winter/pine-tree.webp"
+    },
+    {
+      "id": "gift",
+      "label": "礼物",
+      "material": "paint",
+      "src": "/assets/stickers/winter/gift.webp"
+    },
+    {
+      "id": "bow",
+      "label": "蝴蝶结",
+      "material": "paint",
+      "src": "/assets/stickers/winter/bow.webp"
+    },
+    {
+      "id": "gingerbread",
+      "label": "姜饼人",
+      "material": "paint",
+      "src": "/assets/stickers/winter/gingerbread.webp"
+    },
+    {
+      "id": "stocking",
+      "label": "圣诞袜",
+      "material": "paint",
+      "src": "/assets/stickers/winter/stocking.webp"
+    },
+    {
+      "id": "candy-cane",
+      "label": "糖果拐杖",
+      "material": "paint",
+      "src": "/assets/stickers/winter/candy-cane.webp"
+    },
+    {
+      "id": "snowman",
+      "label": "雪人",
+      "material": "paint",
+      "src": "/assets/stickers/winter/snowman.webp"
+    },
+    {
+      "id": "wreath",
+      "label": "花环",
+      "material": "paint",
+      "src": "/assets/stickers/winter/wreath.webp"
+    },
+    {
+      "id": "candle",
+      "label": "蜡烛",
+      "material": "paint",
+      "src": "/assets/stickers/winter/candle.webp"
+    },
+    {
+      "id": "reindeer",
+      "label": "驯鹿",
+      "material": "paint",
+      "src": "/assets/stickers/winter/reindeer.webp"
+    },
+    {
+      "id": "santa-hat",
+      "label": "圣诞帽",
+      "material": "paint",
+      "src": "/assets/stickers/winter/santa-hat.webp"
+    },
+    {
+      "id": "ornament",
+      "label": "彩球",
+      "material": "foil",
+      "src": "/assets/stickers/winter/ornament.webp"
+    },
+    {
+      "id": "hot-cocoa",
+      "label": "热可可",
+      "material": "paint",
+      "src": "/assets/stickers/winter/hot-cocoa.webp"
+    },
+    {
+      "id": "mittens",
+      "label": "手套",
+      "material": "paint",
+      "src": "/assets/stickers/winter/mittens.webp"
+    },
+    {
+      "id": "penguin",
+      "label": "企鹅",
+      "material": "paint",
+      "src": "/assets/stickers/winter/penguin.webp"
+    }
+  ]
+}
