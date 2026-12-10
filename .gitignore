@@ -40,3 +40,6 @@ wrangler.jsonc
 # Cloudflare build output
 .open-next/
 .wrangler/
+
+# CI ≈‰÷√£®token »± workflow scope£¨µ•∂¿Œ¨ª§£©
+.github/workflows/
